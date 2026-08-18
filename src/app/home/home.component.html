@@ -1,0 +1,14 @@
+<main class="home-page">
+  <header>
+    <div>
+      <p class="eyebrow">Dashboard</p>
+      <h1>Hello, {{ user()?.email }}</h1>
+    </div>
+    <button type="button" (click)="logout()">Log out</button>
+  </header>
+
+  <section class="panel">
+    <h2>You are signed in</h2>
+    <p>This home page is protected by an auth guard. Use Log out to return to the login page.</p>
+  </section>
+</main>
